@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Guess My Vibe</title>
+<link rel="manifest" href="manifest.json">
+<style>
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.container {
+  padding: 24px;
+}
+
+button {
+  background: #111;
+  color: #fff;
+  border: 1px solid #222;
+  padding: 14px 20px;
+  border-radius: 16px;
+  margin-top: 16px;
+}
+
+.locked {
+  opacity: 0.4;
+}
+
+.big-percent {
+  font-size: 160px;
+  font-weight: 800;
+  margin: 20px 0;
+  transform: scale(0.9);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.big-percent.show {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.subline {
+  opacity: 0.6;
+}
+
+.small {
+  font-size: 12px;
+  opacity: 0.5;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div id="modeArea">
+    <h2>CRUSH MODE</h2>
+    <button onclick="reveal()">Hold to Reveal</button>
+    <div id="percent" class="big-percent"></div>
+    <div id="subline" class="subline"></div>
+    <button onclick="share()">Share</button>
+  </div>
+
+  <div id="secretMode" class="locked">
+    <h2>SECRET MODE</h2>
+    <p>unlock with 3 friends</p>
+  </div>
+
+  <div class="small">vibe.app</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
